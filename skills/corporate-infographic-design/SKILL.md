@@ -19,7 +19,8 @@ Read the reference files when you reach each step:
 - `references/craft-rules.md`: cards, shadows, outlines, type, spacing, and the lessons from real client feedback.
 - `references/pptx-build.md` and `scripts/pptx_helpers.py`: building it as editable PowerPoint with theme colours.
 - `references/feedback-lessons.md`: what real users rejected and why, round by round. Read this before showing any design.
-- `references/inspiration/`: the raw notes the catalogue was built from. `favourites-notes.md` (13 top-tier slides, one note each), `pinboard-notes-detailed.md` (150 corporate designs, one note per pin), `earlier-uploads-notes.md` (43 reference images), `brand-folder-notes.md` (16 photos of a big consultancy's decks, brand guide and learning site). Skim them when you need a fresh idea for a specific structure.
+- `references/lessons-from-other-skills.md`: what other open-source design skills learned about avoiding the generic AI look (default looks to avoid, content-to-layout rules, render review).
+- `references/inspiration/`: the raw notes the catalogue was built from. `favourites-notes.md` (13 top-tier slides, one note each), `pinboard-notes-detailed.md` (150 corporate designs, one note per pin), `earlier-uploads-notes.md` (43 reference images), `brand-folder-notes.md` (36 photos of a big consultancy's decks, brand guide and learning site, plus a designer's own working folders), `behance-notes.md` (corporate presentation projects on Behance). Skim them when you need a fresh idea for a specific structure.
 
 ## Workflow
 
@@ -57,6 +58,9 @@ Rules for the concept:
 - **One material family.** If you use 3D objects, glass or textures, every one on the slide (and in the deck) shares the same material, lighting and angle. One 3D object per step, same material, growing in complexity, is a strong pattern.
 - **Generate art from a reference image** when you can (the brand shape, the product, a photo the user gave), so the art belongs to the topic instead of looking stock.
 - **Never invent text, numbers or claims.** Every word on the slide comes from the source content; condensing is fine, adding is not.
+- **Avoid the default AI looks** unless the brief asks: the identical-card kit, the 3- or 6-tile icon grid, caps eyebrows over every heading, rainbow donuts, neon AI brains. See `references/lessons-from-other-skills.md`.
+- **Never shrink text to fit.** Split the slide, add columns or turn the list into a structure.
+- **Review the render, not the code.** Check every slide image against the brief, then remove one accessory.
 - **Colour has a job.** Each colour means one thing (category, side, level, highlight). If you can't say what a colour means, it goes neutral.
 
 ### 4. Choose colours

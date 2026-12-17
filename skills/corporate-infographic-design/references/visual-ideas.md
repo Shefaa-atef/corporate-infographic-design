@@ -118,3 +118,13 @@ Full notes in `references/inspiration/pinboard-notes-detailed.md`.
 - **Glyphs breaking the outline**: big quote marks overlapping the card edges.
 - **Mini gauge in each card** whose needle rises with the level (101 to 401).
 - **Type pairing**: one sans for everything, a serif for one or two emphasised words in the headline.
+
+### From Behance and the designer's own folders
+- **One hero object, re-generated per section colour** (same shape, five colourways) instead of new objects per section.
+- **Dark covers and dividers, light data slides**, sharing one accent colour and one 3D material; the same objects reappear small as icons on the data slides.
+- **The brand mark as a 3D object** (a logo coin, a logo in glass).
+- **Technical line drawing beside a lifestyle photo** of the same product; finish or option swatches as a row of named circles.
+- **Glowing wireframe overlay on a real scene** to show the hidden technical idea (a net, a network, a structure).
+- **Map as the data surface**: routes, sites and flows drawn on the client's own geography.
+- **Framed art panel + numbered plan**: a rounded panel with a giant faded number and the hero image on one side, 3-5 numbered rows on the other; each slide tinted by its image's colour.
+- **Hero + numbered cards + trigger + "so what"**: a complete consulting slide pattern.

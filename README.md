@@ -24,12 +24,14 @@ skills/corporate-infographic-design/
     craft-rules.md         cards, shadows, type, spacing, and lessons from real client feedback
     pptx-build.md          python-pptx build notes, gotchas, Google Slides safety
     feedback-lessons.md    what real users rejected and why, round by round
+    lessons-from-other-skills.md  what other open-source design skills learned (with links)
     inspiration/
       favourites-notes.md          one note per slide on 13 top-tier corporate slides
       pinboard-notes-detailed.md   one note per pin on a 150-design inspiration board (duplicates marked)
       pinboard-notes.md            the short one-line-per-pin version
       earlier-uploads-notes.md     one note per reference image (43 images)
-      brand-folder-notes.md        one note per photo of a consultancy's decks, brand guide and learning site (16)
+      brand-folder-notes.md        one note per photo of a consultancy's house style and a designer's working folders (36)
+      behance-notes.md             notes on corporate presentation projects from Behance
   scripts/
     pptx_helpers.py        theme-colour helpers: fills, gradients, muted outlines, soft shadows, cards, text, icons
     recolor_art.py         recolour AI art into palette colours while keeping its shading
