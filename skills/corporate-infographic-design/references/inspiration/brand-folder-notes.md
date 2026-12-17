@@ -1,0 +1,28 @@
+# Notes on a consultancy's brand and inspiration folder (16 photos)
+
+One note per image: phone photos of a big consulting firm's internal decks, brand guide and learning website, kept by a designer as house-style inspiration. Brand and people names removed. Image 06 is a byte-for-byte duplicate of image 01.
+
+00 Brand guide, typography page: one clean core sans for everything, an Office-safe alternative sans for PowerPoint/Word, and one serif used only to emphasise key words in headlines. Lesson: a two-family type system (sans + a serif accent on a word or two) looks editorial without extra decoration.
+01 Dark title slide: black background, one big iridescent 3D ribbon-ring (rainbow, layered like stacked paper) on the right, scattered glowing particles streaming off it, two viewfinder corner brackets and a small dot grid on top of the object, white caps title bottom-left. Lesson: one vivid generated hero object on black carries a whole cover; small UI marks (brackets, dots) make it feel "tech".
+02 The same ring on black, as a standalone brand asset. Lesson: a brand's hero object can be reused as a corner piece, texture or mask across the deck (see the slides below).
+03 Brand swatch strip: 10 saturated colours (orange, magenta, teal, green, olive, purple, two blues, sky, turquoise) + "Font: Open Sans". Lesson: when a brand has a wide palette, a deck still picks a few and gives each a meaning.
+04 Methodology slide: a curved line runs from a magenta START pill to a green finish-flag; its colour changes along the way (magenta > purple > orange > yellow > green), and each stage has a white icon node ringed in that stage's colour. Under each node, a pill-shaped summary card; under those, ONE big rounded, outlined container with 4 columns of numbered key activities (1.1, 1.2...). Faint brand-ribbon texture at the top-right and bottom-left corners. Lesson: a dense methodology reads well as path + summary + one shared detail panel; the path's colour shift shows progress.
+05 Use-case matrix: three rows (GOVERN / SECURE / OPERATE), each led by a photo tile in the row's colour (magenta, purple, orange) with the word in chunky 3D white letters on a glossy oval and an icon in a white circle. Each row has 4 white cards with a thick right edge in the row colour and a small numbered tab at the bottom-right (1-12). Later cards fade out (work in progress). Lesson: colour = row/pillar; the row label is a designed object, not a text box; numbered tabs give a reading order across 12 items.
+07 Learning site band: teal band with white circular icon badges (thin green arc around the icon, soft shadow), a fine 3D wireframe mesh wave fading in at the right. Lesson: a mesh/wireframe texture in one corner adds depth without clutter.
+08 Same band, colour moving from green (left) to teal (right) under five service badges; badge icons are duotone green. Lesson: a gradient band can quietly show "one family, several branches".
+09 Leadership video block: a tilted rounded photo frame with a white border, the brand ribbon swirling out from behind its corner, and a play button that is itself a green ribbon pill. Background is a soft mint-to-white gradient. Lesson: the brand's shape can break out from behind a photo frame and even become the button.
+10 Learning levels: four white cards (101 > 201 > 301 > 401), each with a small gauge icon whose needle rises with the level, and a green ribbon wedge in the top-right corner. Section headings are centred with thin lines either side. A wide card below spans all four. Lesson: a tiny gauge makes "level" visible in each card; the corner wedge from the brand shape replaces a top accent line.
+11 Three pillars slide: a person photo per pillar, cut out and rising out of a glossy oval with the 3D pillar word across it, a white icon circle overlapping the oval; under each, a white card with a coloured italic heading, body text with bold key phrases, and a solid colour footer band holding the one-line takeaway. Lesson: people breaking out of a shape make the slide feel like a photo; the coloured footer = "so what".
+12 Testimonials: four outlined cards, each with big two-tone quote marks that overlap the card's top-left and bottom-right edges; quote-mark colour cycles teal, teal, blue, green; a round person icon and the program name below each. Lesson: let a glyph break the card outline.
+13 Website home: dark nav bar, the tilted video frame with ribbon, a green band with a bold yellow-green headline and white icon badges, then two badge rosettes (blue and green) for certifications. Lesson: consistent icon badge style across sections.
+14 Website footer area: quick links as two columns of outlined pill rows with a link icon each; an outlined community card with a round green icon; brand ribbon pieces bleeding in from the left and right page edges. Lesson: the brand shape enters from the edges, never sits in the middle as decoration.
+15 The methodology slide (04) shown again next to the swatch strip and font note: the designer's own style reference for that deck.
+
+## What this folder adds to the skill
+- A brand's signature 3D object can be used everywhere in pieces: cover hero, corner wedges, ribbons bleeding in from the edges, behind photo frames, even as a button.
+- Colour per pillar/row, held consistently across photo tile, card edge, number tab, footer band.
+- "Word as object": a pillar name set in chunky 3D letters on a glossy shape, sometimes with a person rising out of it.
+- A path whose colour changes stage by stage, with icon nodes ringed in each stage's colour.
+- Glyphs (quote marks, icons) that break the card outline.
+- Small gauges inside cards to show level.
+- Type: sans for everything + a serif accent word in headlines.
